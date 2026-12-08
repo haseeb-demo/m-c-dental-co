@@ -1,0 +1,9 @@
+# /M&C Dental Co/
+
+Canonical Origin: https://haseeb-demo.github.io/m-c-dental-co
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/m-c-dental-co/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/m-c-dental-co/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/m-c-dental-co/robots.txt): Crawler rules and permissions.
